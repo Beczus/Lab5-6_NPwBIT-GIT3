@@ -1,4 +1,4 @@
 ﻿python -m pip install --upgrade pip
-pip install pyinstaller
-pip install pyyaml
-pip install xmltodict
+python -m pip install pyinstaller
+python -m pip install pyyaml
+python -m pip install xmltodict
