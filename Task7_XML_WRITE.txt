@@ -1,0 +1,3 @@
+﻿Task7:
+- Dodano zapis danych do pliku XML.
+- Jeżeli dane nie mają jednego głównego elementu, program dodaje element root.
