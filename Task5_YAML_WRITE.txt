@@ -1,0 +1,3 @@
+﻿Task5:
+- Dodano zapis danych do plików YAML i YML.
+- Dane są zapisywane z obsługą polskich znaków.
