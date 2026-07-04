@@ -1,0 +1,3 @@
+﻿Task2:
+- Dodano obsługę wczytywania danych z pliku JSON.
+- Dodano walidację błędnej składni JSON przez json.JSONDecodeError.
