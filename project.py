@@ -20,7 +20,7 @@ def get_format(path: Path) -> str:
 
 def read_json(path: Path):
     try:
-        with path.open("r", encoding="utf-8") as file:
+        with path.open("r", encoding="utf-8-sig") as file:
             return json.load(file)
     except json.JSONDecodeError as error:
         raise ValueError(f"Błąd składni JSON w pliku {path}: {error}") from error
@@ -33,7 +33,7 @@ def write_json(data, path: Path) -> None:
 
 def read_yaml(path: Path):
     try:
-        with path.open("r", encoding="utf-8") as file:
+        with path.open("r", encoding="utf-8-sig") as file:
             data = yaml.safe_load(file)
             return {} if data is None else data
     except yaml.YAMLError as error:
@@ -47,7 +47,7 @@ def write_yaml(data, path: Path) -> None:
 
 def read_xml(path: Path):
     try:
-        with path.open("r", encoding="utf-8") as file:
+        with path.open("r", encoding="utf-8-sig") as file:
             return xmltodict.parse(file.read())
     except Exception as error:
         raise ValueError(f"Błąd składni XML w pliku {path}: {error}") from error
@@ -138,3 +138,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
