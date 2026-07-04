@@ -1,0 +1,3 @@
+﻿Task4:
+- Dodano obsługę wczytywania danych z plików YAML i YML.
+- Dodano walidację błędnej składni YAML.
