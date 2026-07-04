@@ -1,0 +1,7 @@
+﻿{
+    "student": {
+        "imie": "Jan",
+        "nazwisko": "Kowalski",
+        "oceny": [5, 4, 3]
+    }
+}

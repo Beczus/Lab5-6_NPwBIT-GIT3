@@ -1,0 +1,7 @@
+﻿student:
+  imie: Anna
+  nazwisko: Nowak
+  oceny:
+    - 5
+    - 5
+    - 4
